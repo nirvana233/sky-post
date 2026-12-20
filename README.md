@@ -4,6 +4,8 @@
 
 An original single-file HTML5 arcade jumping game. Guide a rabbit courier across floating islands, collect letters and stars, deliver express mail by paper plane, and race your own best route in a deterministic 60-second daily challenge.
 
+**在线试玩 / Play online:** <https://nirvana233.github.io/sky-post/>
+
 ![Home](docs/screenshots/home.jpg)
 ![Gameplay](docs/screenshots/gameplay.jpg)
 ![Daily challenge](docs/screenshots/daily.jpg)
