@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#1489ec">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <title>云上邮差 · SKY POST</title>
+  <!--favicon-->
+  <!--styles-->
+</head>
+<body>
+  <main id="stage">
+    <canvas id="sky" aria-label="云上邮差，自动弹跳，左右移动收集信件"></canvas>
+    <div id="loading" role="status"><span class="loading-mail"></span><b>正在整理邮包…</b></div>
+    <section id="home" class="screen" hidden aria-label="云上邮差">
+      <h1 class="sr-only">云上邮差 · SKY POST</h1>
+      <div class="topbar">
+        <div class="wallet">
+          <button class="counter" data-action="outfits" aria-label="星星与装扮">
+            <img data-image="star" alt=""><span id="wallet">0</span>
+          </button>
+          <button class="counter" data-action="stamps" aria-label="最高纪录与邮票册">
+            <img data-image="cup" alt=""><span id="best">0</span><small>m</small>
+          </button>
+        </div>
+        <div class="tools">
+          <button class="round question" data-action="guide" aria-label="玩法说明">?</button>
+          <button class="round" data-action="settings" aria-label="设置"><img data-image="gear" alt=""></button>
+        </div>
+      </div>
+      <div class="dock">
+        <button class="satellite" data-action="outfits">
+          <span class="disc"><img data-image="shirt" alt=""></span><span class="edged">装扮</span>
+        </button>
+        <button class="candy start" data-action="start">
+          <span class="triangle" aria-hidden="true"></span><span>开始游戏</span>
+        </button>
+        <button class="satellite" data-action="tasks">
+          <span class="disc"><img data-image="quests" alt=""><i class="dot" id="dot" hidden></i></span>
+          <span class="edged">任务</span>
+        </button>
+      </div>
+      <div id="controls" class="controls"></div>
+    </section>
+    <section id="hud" class="screen" hidden aria-label="飞行中">
+      <div class="topbar">
+        <div class="run-counters">
+          <div class="counter"><img data-image="star" alt=""><span id="score">0</span></div>
+          <div class="postbag" aria-label="收集信件">
+            <img data-image="letter" alt=""><img data-image="letter" alt=""><img data-image="letter" alt="">
+          </div>
+        </div>
+        <div class="flight-stats">
+          <div class="altimeter edged"><span id="height">0</span><small>m</small></div>
+          <div class="combo" id="combo" hidden>
+            <img data-image="bolt" alt="">精准 <b>1</b>/3
+          </div>
+        </div>
+        <div class="run-actions">
+          <div class="timer" id="trial-time" role="timer" aria-label="剩余秒数" hidden><b></b></div>
+          <button class="round pause-button" data-action="pause" aria-label="暂停"><i></i><i></i></button>
+        </div>
+      </div>
+      <div class="boosts">
+        <div class="boost" id="bubble" hidden><img data-image="shield" alt="守护气泡"></div>
+        <div class="boost" id="magnet" hidden><img data-image="magnet" alt="星星磁铁"><b></b></div>
+      </div>
+      <div class="notice" id="notice" role="status" hidden></div>
+      <div id="instruction" class="instruct" hidden></div>
+      <div class="countdown edged" id="countdown" hidden></div>
+    </section>
+    <div id="overlay" hidden>
+      <section class="panel" role="dialog" aria-modal="true" aria-labelledby="panel-title" tabindex="-1">
+        <h2 id="panel-title"></h2>
+        <button class="close round" data-action="close" aria-label="关闭"></button>
+        <div class="panel-content" id="panel-content"></div>
+      </section>
+    </div>
+    <div class="toast" id="toast" role="status" hidden></div>
+  </main>
+  <!--textures-->
+  <!--game-->
+  <!--licenses-->
+</body>
+</html>
